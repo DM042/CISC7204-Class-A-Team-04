@@ -1,0 +1,27 @@
+check,passed
+"Base has 2,466,226 observations",True
+Adults at work,True
+Finite positive weights,True
+Human Beta groups complete,True
+56 available months,True
+Valid usual hours are 1 to 996,True
+Part-time event is 1 to 34 usual hours,True
+"Usual-hours sample has 2,315,165 observations",True
+Low: valid count,True
+Low: event count,True
+Low: weighted denominator,True
+Low: weighted rate,True
+Mid: valid count,True
+Mid: event count,True
+Mid: weighted denominator,True
+Mid: weighted rate,True
+High: valid count,True
+High: event count,True
+High: weighted denominator,True
+High: weighted rate,True
+Low: shares sum to 100,True
+Low: contributions sum to rate,True
+Mid: shares sum to 100,True
+Mid: contributions sum to rate,True
+High: shares sum to 100,True
+High: contributions sum to rate,True

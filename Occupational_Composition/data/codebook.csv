@@ -1,0 +1,34 @@
+column,dtype,description
+YEAR,int64,Survey calendar year.
+MONTH,int64,"Survey calendar month, 1 to 12."
+WTFINL,float64,Final Basic Monthly person weight. Used for weighted statistics.
+AGE,int64,Age in years. Shared base retains age >= 18.
+age_group,category,Team age grouping. Not used in this module.
+SEX,int64,Inherited sex code. Not used in this module.
+EDUC,int64,Inherited education code. Not used in this module.
+education_group,str,Team education grouping. Not used in this module.
+EMPSTAT,int64,Employment status. This module verifies EMPSTAT = 10 (at work).
+OCC2010,int64,Harmonized occupation code used to create the analytical occupation families.
+CLASSWKR,int64,"Class of worker. Inherited, not used."
+exposure_human_beta,float64,"Human Beta occupation score, inherited from the team mapping."
+exposure_dv_beta,float64,"Alternative occupational exposure score, inherited and not used."
+exposure_human_gamma,float64,"Alternative occupational exposure score, inherited and not used."
+exposure_dv_gamma,float64,"Alternative occupational exposure score, inherited and not used."
+exposure_group_human_beta,category,"Fixed pooled Human Beta group: Low, Mid or High. This module preserves the assignments."
+exposure_group_dv_beta,category,"Alternative-score exposure grouping, inherited and not used."
+exposure_group_human_gamma,category,"Alternative-score exposure grouping, inherited and not used."
+MULTJOB,float64,"Multiple-jobholding response. 2 indicates yes, with valid values 1 and 2."
+multiple_jobholding,bool,Inherited Boolean multiple-jobholding event. Not an outcome analysed in this occupational module.
+mj_valid,bool,Inherited validity flag for multiple jobholding.
+UHRSWORKT,int64,Usual weekly hours across all jobs. 1-34 denotes usual part-time; valid 1-996.
+AHRSWORKT,int64,Actual hours last week. Inherited field; not used for the usual-hours occupational breakdown.
+hours_valid,bool,Boolean shared validity flag for usual weekly hours; checked against 1-996.
+part_time,bool,Boolean shared usual part-time event flag; checked against 1-34 usual hours.
+WKSTAT,int64,Full/part-time status classification. See source documentation for the official third indicator.
+wkstat_valid,bool,Inherited WKSTAT validity flag.
+wkstat_event,bool,Inherited indicator for official WKSTAT event.
+involuntary_pt_official,bool,Inherited official WKSTAT 21/22 event flag. Not used in this module.
+WHYPTLWK,int64,"Reason for short hours. Inherited, not used."
+involuntary_pt_proxy,bool,"Exploratory/legacy part-time proxy, inherited and not used."
+involuntary_pt_proxy_core_legacy,bool,"Exploratory/legacy part-time proxy, inherited and not used."
+involuntary_pt_proxy_broad_legacy,bool,"Exploratory/legacy part-time proxy, inherited and not used."

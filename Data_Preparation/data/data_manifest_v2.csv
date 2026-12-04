@@ -1,0 +1,5 @@
+file,source,version,notes,accessed,sha256
+data/cps_00003.csv.gz,IPUMS CPS,cps_00003,Basic Monthly 2022-01 to 2026-09; includes ASEC rows; 2025-10 missing,2026-11-14,3e1f6870eb9ab049a6244b1ca531d10529cb7b1c00afb0a1b0b40823b11d374d
+data/occ_occsoc_crosswalk_2000_onward_with_code_descriptions.csv,IPUMS USA,OCC-OCCSOC crosswalk 2000 onward,OCC2010 to SOC2010,2026-11-14,8ad308eb7cc5f6987e3086e61c9dceeefe19ef3ca9462744a0bfd20295f51a86
+data/soc_2010_to_2018_crosswalk.csv,BLS via Jann crosswalk mirror,soc_2010_to_2018_crosswalk,900 pairs; 553017 corrected,2026-11-14,18650a08c743f36ff19ce440c9ca21b6eb4c8f165a1273ff38bfa5be9e6a10ae
+data/occ_level.csv,OpenAI GPTs-are-GPTs,commit 0471612,923 O*NET-SOC 2019 records; human_rating_beta primary,2026-11-14,5a7184b0b7c6b36109276dc4b29349a2fa71c6e38b5180c984acebe772a26ffc

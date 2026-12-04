@@ -1,0 +1,55 @@
+module,category,exposure,outcome,valid_n,within_exposure_share_pct,weighted_rate_pct
+age_group,18-34,Low,multiple_jobholding,294838,38.820343074107896,4.2606251715691545
+age_group,18-34,Low,part_time,274157,38.820343074107896,23.348614418028554
+age_group,18-34,Low,involuntary_pt_official,294838,38.820343074107896,5.8069225941385545
+age_group,18-34,Mid,multiple_jobholding,225868,30.258125630933744,6.11889814231813
+age_group,18-34,Mid,part_time,213775,30.258125630933744,18.04885654282951
+age_group,18-34,Mid,involuntary_pt_official,225868,30.258125630933744,2.8187163798717174
+age_group,18-34,High,multiple_jobholding,236957,32.10839453960716,5.2446051696147125
+age_group,18-34,High,part_time,227627,32.10839453960716,15.846930725226901
+age_group,18-34,High,involuntary_pt_official,236957,32.10839453960716,2.6645879311023517
+age_group,35-54,Low,multiple_jobholding,320986,39.32717159737603,4.512645649677088
+age_group,35-54,Low,part_time,298882,39.32717159737603,12.461598309219031
+age_group,35-54,Low,involuntary_pt_official,320986,39.32717159737603,4.409899762764575
+age_group,35-54,Mid,multiple_jobholding,369821,44.416528058153276,6.779213867068815
+age_group,35-54,Mid,part_time,348768,44.416528058153276,9.66648581385616
+age_group,35-54,Mid,involuntary_pt_official,369821,44.416528058153276,1.5437560842349967
+age_group,35-54,High,multiple_jobholding,365168,44.24154171084485,6.115352325596878
+age_group,35-54,High,part_time,349860,44.24154171084485,7.491602021011065
+age_group,35-54,High,involuntary_pt_official,365168,44.24154171084485,1.3250429594956825
+age_group,55+,Low,multiple_jobholding,199839,21.852485328516078,3.7923288847683607
+age_group,55+,Low,part_time,183623,21.852485328516078,21.17281446236788
+age_group,55+,Low,involuntary_pt_official,199839,21.852485328516078,3.379086691327516
+age_group,55+,Mid,multiple_jobholding,235723,25.325346310912995,5.759886114540258
+age_group,55+,Mid,part_time,215811,25.325346310912995,20.096538807959867
+age_group,55+,Mid,involuntary_pt_official,235723,25.325346310912995,1.6168236450542472
+age_group,55+,High,multiple_jobholding,217026,23.65006374954799,5.235052999176575
+age_group,55+,High,part_time,202662,23.65006374954799,17.72125753949317
+age_group,55+,High,involuntary_pt_official,217026,23.65006374954799,1.4103768043202103
+education_group,Bachelor+,Low,multiple_jobholding,110182,13.525619978633303,6.8921418502938385
+education_group,Bachelor+,Low,part_time,101289,13.525619978633303,19.431361518098456
+education_group,Bachelor+,Low,involuntary_pt_official,110182,13.525619978633303,4.1266453181975065
+education_group,Bachelor+,Mid,multiple_jobholding,411496,49.93083773907971,7.016247590006755
+education_group,Bachelor+,Mid,part_time,388148,49.93083773907971,11.955094343894464
+education_group,Bachelor+,Mid,involuntary_pt_official,411496,49.93083773907971,1.2304935690067837
+education_group,Bachelor+,High,multiple_jobholding,505674,62.11017695985799,6.013721327797391
+education_group,Bachelor+,High,part_time,483208,62.11017695985799,8.693514832606077
+education_group,Bachelor+,High,involuntary_pt_official,505674,62.11017695985799,1.2667663732456802
+education_group,HS or less,Low,multiple_jobholding,466927,57.68927698573736,3.001723855133547
+education_group,HS or less,Low,part_time,434627,57.68927698573736,16.883650005717666
+education_group,HS or less,Low,involuntary_pt_official,466927,57.68927698573736,5.346520265526887
+education_group,HS or less,Mid,multiple_jobholding,196636,23.42333896737782,4.4309170699617235
+education_group,HS or less,Mid,part_time,182437,23.42333896737782,17.13862148137848
+education_group,HS or less,Mid,involuntary_pt_official,196636,23.42333896737782,3.2756771232377466
+education_group,HS or less,High,multiple_jobholding,134455,16.286059760188394,3.9895174632449564
+education_group,HS or less,High,part_time,127489,16.286059760188394,19.961032721608834
+education_group,HS or less,High,involuntary_pt_official,134455,16.286059760188394,3.4643065536797932
+education_group,Some college/Assoc,Low,multiple_jobholding,238554,28.785103035629337,5.535938550998433
+education_group,Some college/Assoc,Low,part_time,220746,28.785103035629337,21.597934644670026
+education_group,Some college/Assoc,Low,involuntary_pt_official,238554,28.785103035629337,3.767390700325859
+education_group,Some college/Assoc,Mid,multiple_jobholding,223280,26.64582329354248,6.680696176403538
+education_group,Some college/Assoc,Mid,part_time,207769,26.64582329354248,18.20341615315183
+education_group,Some college/Assoc,Mid,involuntary_pt_official,223280,26.64582329354248,2.1255529447481343
+education_group,Some college/Assoc,High,multiple_jobholding,179022,21.603763279953622,5.752284305969467
+education_group,Some college/Assoc,High,part_time,169452,21.603763279953622,18.245134778347182
+education_group,Some college/Assoc,High,involuntary_pt_official,179022,21.603763279953622,1.9641993643303406

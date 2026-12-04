@@ -1,0 +1,19 @@
+﻿variable,role,type,description,coding_or_validity,analysis_use
+YEAR,Input,Integer,Survey year,2022–2026,Select available survey periods
+MONTH,Input,Integer,Survey month,1–12; October 2025 absent; through September 2026,Select available survey periods
+WTFINL,Input,Numeric,Basic Monthly final survey weight,Positive and finite,All weighted shares and rates
+AGE,Input,Integer,Age in years,18 or above,Common sample eligibility
+EDUC,Input,Integer,Educational attainment code,"2–73: HS or less; 81,91,92: Some college/Assoc; 111,123,124,125: Bachelor+; other: Unclassified",Recode education_group
+EMPSTAT,Input,Integer,Employment status,10: employed and at work,Common sample eligibility
+OCC2010,Input,Integer,Harmonized 2010 occupation code,10–9750; 456 observed matched codes,Occupation and exposure linkage
+exposure_human_beta,Input,Numeric,Human Beta occupation-level exposure (E1 + 0.5E2),0–1; fixed score per occupation,Assign common exposure group
+exposure_group_human_beta,Input,Category,Stored pooled Human Beta group,Low / Middle / High (Mid normalized to Middle if present),Common exposure classification
+education_group,Input / recoded,Category,"Stored education category, recomputed from EDUC",HS or less / Some college/Assoc / Bachelor+; otherwise Unclassified,Subgroup analysis
+MULTJOB,Input,Integer,Multiple jobholding in reference week,1: one job; 2: more than one job; other: invalid,"Event 2 among valid 1,2"
+UHRSWORKT,Input,Integer,Usual weekly hours at all jobs,"1–996 valid; 1–34 event; 0,997,999 invalid",Usual part-time outcome
+WKSTAT,Input,Integer,Full/part-time work status recode,"Valid: 11,12,13,14,15,21,22,41,42; event: 21,22",Involuntary part-time outcome
+AHRSWORKT,Input,Integer,Actual hours worked last week,1–34 required for WKSTAT 21/22 events,Economic part-time consistency check
+exposure_group,Derived,Category,Recalculated pooled Human Beta group,Low <= 0.2333333333333333; Middle > lower cutoff and <= 0.4318181818181818; High > upper cutoff,All subgroup and overall comparisons
+Multiple jobholding,Derived,Numeric flag,Multiple-jobholding event,1: MULTJOB=2; 0: MULTJOB=1; NaN otherwise,Weighted outcome rate
+Usual part-time,Derived,Numeric flag,Usual part-time event,1: UHRSWORKT 1–34; 0: 35–996; NaN otherwise,Weighted outcome rate
+Involuntary part-time,Derived,Numeric flag,Economic-reason part-time event,"1: WKSTAT 21/22; 0: 11,12,13,14,15,41,42; NaN otherwise",Weighted outcome rate

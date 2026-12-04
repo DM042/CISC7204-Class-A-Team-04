@@ -1,0 +1,31 @@
+{
+  "source_version": "handoff_2026-11-14_v2",
+  "original_file": "01_data/analysis_table_v2.parquet",
+  "original_sha256": "eff6f57b00187bc37a11681cbd1ff7859797c4defda71d3dcee86a203ff2e1e0",
+  "input_file": "data/age_input_v2.parquet",
+  "input_sha256": "99227bb7bb549822d59c5dc9e8aa5fc03e308bd345d433a706559bbaa17d8253",
+  "rows": 2466226,
+  "columns": [
+    "YEAR",
+    "MONTH",
+    "WTFINL",
+    "AGE",
+    "age_group",
+    "EMPSTAT",
+    "OCC2010",
+    "exposure_human_beta",
+    "exposure_group_human_beta",
+    "MULTJOB",
+    "UHRSWORKT",
+    "AHRSWORKT",
+    "WKSTAT",
+    "multiple_jobholding",
+    "mj_valid",
+    "hours_valid",
+    "part_time",
+    "wkstat_valid",
+    "involuntary_pt_official"
+  ],
+  "preparation": "Column projection only. All rows retained with identical values. No refiltering, sampling, regrouping or score recalculation. Source index omitted.",
+  "scope": "Standalone age-workstream module, not the whole team raw-data archive."
+}

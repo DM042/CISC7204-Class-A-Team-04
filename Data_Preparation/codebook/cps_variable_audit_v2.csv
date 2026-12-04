@@ -1,0 +1,14 @@
+variable,in_extract,basic_monthly,nonmissing_rows,usable_with_wtfinl,use,verdict
+YEAR,Yes,Yes,"6,190,987",Yes,time filter,Use
+MONTH,Yes,Yes,"6,190,987",Yes,time filter,Use
+WTFINL,Yes,Yes,"5,471,003",Yes,weight,Use
+WKSTAT,Yes,Yes,"6,190,987",Yes,official third indicator,"Use; 21/22 event, 11-15/41/42 non-event"
+PRWKSTAT,No,NA,0,NA,source crosswalk check,Not available; optional check documented
+STRATA,No,NA,0,NA,design-based CI,Not available; descriptive estimates only
+PSU,No,NA,0,NA,design-based CI,Not available; descriptive estimates only
+EMPSTAT,Yes,Yes,"6,190,987",Yes,employment filter,10 = employed
+OCC2010,Yes,Yes,"6,190,987",Yes,occupation merge,Use; 9999 excluded
+MULTJOB,Yes,Yes,"5,471,003",Yes,multiple jobholding,Recode == 2
+UHRSWORKT,Yes,Yes,"6,190,987",Yes,part-time,1-34; 997 excluded
+AHRSWORKT,Yes,Yes,"6,190,987",Yes,official event audit,1-34 for WKSTAT events
+WHYPTLWK,Yes,Yes,"6,190,987",Yes,proxy only,Exploratory proxy

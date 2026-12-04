@@ -1,0 +1,4 @@
+indicator,status,low_rate_pct,mid_rate_pct,high_rate_pct,high_minus_low_pp,low_n,mid_n,high_n,low_events,mid_events,high_events
+Multiple jobholding,final,4.2574,6.3213,5.6276,1.3702,815663,831412,819151,36595,54053,48536
+Usual part-time,final,18.5803,14.8151,12.5682,-6.0121,756662,778354,780149,140829,117891,100276
+Involuntary part-time (WKSTAT 21/22),official_pending_signoff,4.727,1.948,1.7753,-2.9516,815663,831412,819151,35214,15068,13603

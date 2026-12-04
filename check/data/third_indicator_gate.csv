@@ -1,0 +1,10 @@
+check,expected,observed,pass,note,overall_status
+WKSTAT present in all 56 months,56/56 months,56/56,True,All months have non-missing WKSTAT,provisional_pass_pending_signoff
+Valid WKSTAT denominator in every month,100% valid,min 100.00%,True,All employed rows have valid WKSTAT in this extract,provisional_pass_pending_signoff
+Official events EMPSTAT=10,all,63885/63885,True,Event definition requires employed,provisional_pass_pending_signoff
+Official events AHRSWORKT 1-34,all,63885/63885,True,Event definition requires short actual hours,provisional_pass_pending_signoff
+Event contradictions,0,0,True,No unresolved contradictions,provisional_pass_pending_signoff
+WKSTAT 13/42 in employed base,0,0,True,They occur only among EMPSTAT=12 (unemployed) in this extract,provisional_pass_pending_signoff
+WKSTAT 10/20/40,0 or documented,0,True,Absent in this extract; documented as zero-count,provisional_pass_pending_signoff
+PRWKSTAT source cross-check,optional,not available,False,Optional source variable absent; WKSTAT is the Census recode,provisional_pass_pending_signoff
+Mao Wenhui sign-off,required,pending,False,Formal gate sign-off not yet recorded,provisional_pass_pending_signoff

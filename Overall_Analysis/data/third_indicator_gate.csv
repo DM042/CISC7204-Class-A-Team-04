@@ -1,0 +1,10 @@
+check,expected,observed,pass,note,overall_status
+WKSTAT present in all 56 months,56/56 months,56/56,True,All months have non-missing WKSTAT,passed
+Valid WKSTAT denominator in every month,100% valid,min 100.00%,True,All employed rows have valid WKSTAT in this extract,passed
+Official events EMPSTAT=10,all,63885/63885,True,Event definition requires employed,passed
+Official events AHRSWORKT 1-34,all,63885/63885,True,Event definition requires short actual hours,passed
+Event contradictions,0,0,True,No unresolved contradictions,passed
+WKSTAT 13/42 in employed base,0,0,True,They occur only among EMPSTAT=12 (unemployed) in this extract,passed
+WKSTAT 10/20/40,0 or documented,0,True,Absent in this extract; documented as zero-count,passed
+PRWKSTAT source cross-check,optional,not available,False,Optional source variable absent; WKSTAT is the Census recode,passed
+Mao Wenhui sign-off,required,approved,True,Reviewed and approved by Mao Wenhui on 2026-11-14,passed

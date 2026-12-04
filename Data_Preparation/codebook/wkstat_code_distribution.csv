@@ -1,0 +1,16 @@
+wkstat,label,full_n,full_weighted_share_pct,employed_n,employed_weighted_share_pct,treatment,note
+10,Full-time schedules,0,0.0,0,0.0,absent,Zero cases in this extract
+11,"Full-time hours (35+), usually full-time",1894598,35.774881854851444,1890207,77.11532973616605,non-event,
+12,"Part-time non-economic, usually full-time",158475,2.846220061019792,157877,6.1273226040027495,non-event,
+13,"Not at work, usually full-time",69544,1.2703169496673095,0,0.0,excluded: EMPSTAT != 10,Only EMPSTAT=12 (employed but absent) in this extract; absent from employed base
+14,"Full-time hours, usually part-time for economic reasons",2087,0.042850696633372196,2070,0.09179191175913867,non-event,
+15,"Full-time hours, usually part-time for non-economic reasons",12035,0.21637881960778393,11777,0.4575786340957836,non-event,
+20,Part-time for economic reasons (unspecified usual status),0,0.0,0,0.0,absent,Zero cases in this extract
+21,"Part-time for economic reasons, usually full-time",22907,0.4349953967082426,22734,0.933221478460326,event,
+22,"Part-time hours, usually part-time for economic reasons",41782,0.8891216424145153,41151,1.895139325646298,event,
+40,Part-time for non-economic reasons (unspecified usual status),0,0.0,0,0.0,absent,Zero cases in this extract
+41,"Part-time hours, usually part-time for non-economic reasons",372126,6.767301098857191,340410,13.379616309869661,non-event,
+42,"Not at work, usually part-time",29384,0.5209219006142836,0,0.0,excluded: EMPSTAT != 10,Only EMPSTAT=12 (employed but absent) in this extract; absent from employed base
+50,"Unemployed, seeking full-time work",79656,1.65125383916471,0,0.0,excluded: unemployed,
+60,"Unemployed, seeking part-time work",19883,0.3925577833340107,0,0.0,excluded: unemployed,
+99,"NIU, blank, or not in labor force",2768526,49.193199957127334,0,0.0,excluded: NILF,

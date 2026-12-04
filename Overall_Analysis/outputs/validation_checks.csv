@@ -1,0 +1,19 @@
+check,passed
+"Base has 2,466,226 observations",True
+"Weighted total is 8,624,657,804 person-months",True
+56 available months,True
+All records are employed and at work (EMPSTAT 10),True
+All records are aged 18 or above,True
+OCC2010 inside 10-9750,True
+Weights are positive and finite,True
+MULTJOB flag reproduces stored column,True
+Usual part-time flag reproduces stored column,True
+WKSTAT 21/22 flag reproduces stored column,True
+Valid usual hours are 1 to 996,True
+Part-time event is 1 to 34 usual hours,True
+Reason-code proxy reproduces the stored column,True
+WKSTAT is valid for every record,True
+Fixed cut-offs are 0.2333 and 0.4318,True
+Stored grouping matches the recomputed terciles,True
+Weighted coverage is 100%,True
+Rates reproduce the team reference,True

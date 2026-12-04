@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy
+pyarrow
+nbformat
+nbclient
+nbconvert
+ipykernel
+ipython

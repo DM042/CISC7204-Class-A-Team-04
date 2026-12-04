@@ -1,0 +1,34 @@
+column,dtype,description
+YEAR,int64,Survey calendar year.
+MONTH,int64,"Survey calendar month, 1 to 12."
+WTFINL,float64,Final Basic Monthly person weight. Used for every weighted statistic.
+AGE,int64,Age in years. Shared base retains age >= 18.
+age_group,category,Team age grouping. Not used in this module.
+SEX,int64,Inherited sex code. Not used in this module.
+EDUC,int64,Inherited education code. Not used in this module.
+education_group,object,Team education grouping. Not used in this module.
+EMPSTAT,int64,Employment status; the shared base keeps EMPSTAT = 10.
+OCC2010,int64,"2010 Census occupation code; base keeps 10 to 9,750."
+CLASSWKR,int64,Class of worker. Not used in this module.
+exposure_human_beta,float64,Primary score: Eloundou human_rating_beta. Groups are terciles of this.
+exposure_dv_beta,float64,GPT-4 beta score (dv_rating_beta); robustness only.
+exposure_human_gamma,float64,Human gamma score; robustness only.
+exposure_dv_gamma,float64,GPT-4 gamma score; not used here.
+exposure_group_human_beta,category,Primary grouping used throughout this module.
+exposure_group_dv_beta,category,Terciles of exposure_dv_beta; robustness grouping.
+exposure_group_human_gamma,category,Terciles of exposure_human_gamma; robustness grouping.
+MULTJOB,float64,More than one job in the reference week; 2 = yes.
+multiple_jobholding,bool,Derived flag: MULTJOB = 2.
+mj_valid,bool,"Derived validity mask: MULTJOB in {1, 2}."
+UHRSWORKT,int64,"Usual weekly hours at all jobs. 997 varies, 999 NIU."
+AHRSWORKT,int64,"Actual weekly hours last week, used only by the legacy proxies."
+hours_valid,bool,Derived validity mask: UHRSWORKT 1-996.
+part_time,bool,Derived flag: usual hours 1-34.
+WKSTAT,int64,Full/part-time status; 21 and 22 mark economic-reason short hours.
+wkstat_valid,bool,Validity mask for WKSTAT; all records valid in this extract.
+wkstat_event,bool,Inherited event flag for WKSTAT 21/22.
+involuntary_pt_official,bool,Official flag: WKSTAT 21 or 22 (economic-reason short hours).
+WHYPTLWK,int64,"Reason for part-time work, used only by the legacy proxies."
+involuntary_pt_proxy,bool,Reason-code proxy: AHRSWORKT 1-34 with WHYPTLWK 10/20/60.
+involuntary_pt_proxy_core_legacy,bool,"Earlier narrow proxy, kept for comparison."
+involuntary_pt_proxy_broad_legacy,bool,"Earlier broad proxy, kept for comparison."

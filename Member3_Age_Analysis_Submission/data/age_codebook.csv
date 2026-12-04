@@ -1,0 +1,20 @@
+variable,description,analysis_rule
+YEAR,CPS survey year,Time coverage
+MONTH,CPS survey month 1-12,October 2025 is absent
+WTFINL,Basic Monthly final weight,Positive finite weights; pooled weighted totals are person-months
+AGE,Age in years,All records >=18
+age_group,18-34 / 35-54 / 55+,Age composition and within-age estimates
+EMPSTAT,10=at work; 12=has job but not at work,This module includes code 10 only; 12 is not unemployed
+OCC2010,Census 2010 occupation code,Inherited crosswalk; range10-9750
+exposure_human_beta,Occupation-level exposure inherited from human_rating_beta,Primary score; supplied mapping checked
+exposure_group_human_beta,Low / Mid / High from common pooled weighted terciles,Low<=q33; q33<Mid<=q67; High>q67; never recalculated within ages
+MULTJOB,1=one job; 2=more than one job; 0=NIU,Event2; valid1/2
+UHRSWORKT,Usual hours across all jobs,Event1-34; valid1-996;997 varies and NIU excluded
+AHRSWORKT,Actual hours last week,Used for auditing WKSTAT event hours1-34
+WKSTAT,Census/IPUMS full/part-time and reason recode,Event21/22; valid11/12/13/14/15/21/22/41/42
+multiple_jobholding,Supplied Boolean event,Independently reconstructed from MULTJOB
+mj_valid,Supplied multiple-jobholding validity flag,Checked against MULTJOB1/2
+hours_valid,Supplied usual-hours validity flag,Checked against UHRSWORKT1-996
+part_time,Supplied usual part-time event,Checked against UHRSWORKT1-34
+wkstat_valid,Supplied WKSTAT validity flag,Checked against documented valid codes
+involuntary_pt_official,Supplied WKSTAT21/22 event,Checked independently; not the WHYPTLWK proxy

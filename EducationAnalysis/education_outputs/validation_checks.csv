@@ -1,0 +1,18 @@
+check,passed
+Common v2 row count,True
+"Age, at-work status, valid OCC2010, positive finite weights",True
+56 expected Basic Monthly periods,True
+456 matched occupation codes,True
+One Human Beta score per OCC2010,True
+Human Beta score range,True
+Fixed cutoffs agree with stored groups,True
+EDUC recode agrees with shared groups,True
+All records classified by education,True
+Economic part-time cases have 1–34 actual hours,True
+Composition shares total 100% within exposure,True
+27 finite rates within 0–100%,True
+9 finite high-minus-low contrasts,True
+No sparse outcome cells,True
+Subgroup counts sum to full base,True
+Valid denominators sum to team base by indicator,True
+All 9 subgroup aggregates reproduce overall rates,True

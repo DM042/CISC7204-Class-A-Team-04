@@ -1,0 +1,34 @@
+column,description,dtype
+YEAR,CPS survey year,int
+MONTH,CPS survey month,int
+WTFINL,CPS Basic Monthly final weight,float
+AGE,Age in years,int
+age_group,18-34 / 35-54 / 55+,category
+SEX,CPS sex code,int
+EDUC,CPS education code,int
+education_group,HS or less / Some college/Assoc / Bachelor+,category
+EMPSTAT,CPS employment status; 10 = employed,int
+OCC2010,Census 2010 occupation code,int
+CLASSWKR,Class of worker,int
+exposure_human_beta,Eloundou human_rating_beta (E1+0.5E2); PRIMARY,float
+exposure_dv_beta,Eloundou dv_rating_beta (GPT-4); robustness,float
+exposure_human_gamma,Eloundou human_rating_gamma; robustness,float
+exposure_dv_gamma,Eloundou dv_rating_gamma; robustness,float
+exposure_group_human_beta,Weighted terciles of exposure_human_beta; PRIMARY,category
+exposure_group_dv_beta,Weighted terciles of exposure_dv_beta; robustness,category
+exposure_group_human_gamma,Weighted terciles of exposure_human_gamma; robustness,category
+MULTJOB,"0 = NIU, 1 = one job, 2 = more than one job",int
+multiple_jobholding,MULTJOB == 2,bool
+mj_valid,"MULTJOB in {1,2}",bool
+UHRSWORKT,Usual hours at all jobs; 997 = hours vary,int
+AHRSWORKT,Actual hours last week; 999 = NIU,int
+hours_valid,UHRSWORKT in 1-996,bool
+part_time,UHRSWORKT 1-34,bool
+WKSTAT,CPS full/part-time status recode,int
+wkstat_valid,"WKSTAT in {11,12,13,14,15,21,22,41,42}",bool
+wkstat_event,"WKSTAT in {21,22}",bool
+involuntary_pt_official,Official involuntary part-time: WKSTAT 21/22 and valid,bool
+WHYPTLWK,Reason for part-time last week; 0 = NIU,int
+involuntary_pt_proxy,"Proposal proxy: AHRSWORKT 1-34 + WHYPTLWK {010,020,060}",bool
+involuntary_pt_proxy_core_legacy,"Legacy proxy: WHYPTLWK {10,11,12,50,51,52,60}",bool
+involuntary_pt_proxy_broad_legacy,"Legacy broad proxy: core + {20,30,40}",bool

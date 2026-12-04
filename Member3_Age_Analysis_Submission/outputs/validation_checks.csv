@@ -1,0 +1,32 @@
+Check,Passed
+All observations are at-work adults,True
+Valid occupation code range,True
+Positive finite weights,True
+Primary scores are finite,True
+Stored groups match fixed pooled Human Beta cutoffs,True
+Stored age categories match age boundaries,True
+Occupation-score mapping has unique keys,True
+Every row matches the supplied Human Beta occupation map,True
+Expected 56 available months,True
+multiple_jobholding: valid flag agrees with supplied data,True
+multiple_jobholding: event flag agrees with supplied data,True
+part_time: valid flag agrees with supplied data,True
+part_time: event flag agrees with supplied data,True
+involuntary_pt_official: valid flag agrees with supplied data,True
+involuntary_pt_official: event flag agrees with supplied data,True
+WKSTAT events have short actual hours,True
+Age shares sum to 100 within each exposure group,True
+All 27 age x exposure x outcome cells exist,True
+All calculated rates are between 0 and 100,True
+All 27 reference rows reconciled,True
+Age rates reproduce team reference,True
+Age valid counts and event counts reproduce reference,True
+Age weighted denominators reproduce reference,True
+Age aggregates reproduce all nine overall rates,True
+Main figure files exist,True
+Usual part-time High-Low gaps are negative at every age,True
+Economic-reason part-time High-Low gaps are negative at every age,True
+Multiple-jobholding High-Low gaps are positive at every age,True
+"Middle has highest multiple-jobholding rate, age 18-34",True
+"Middle has highest multiple-jobholding rate, age 35-54",True
+"Middle has highest multiple-jobholding rate, age 55+",True
